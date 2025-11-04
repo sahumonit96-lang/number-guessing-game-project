@@ -1,2 +1,35 @@
-# number-guessing-game-project
-This is a fun and beginner-friendly Number Guessing Game written in C language. The computer randomly chooses a number between 1 and 100, and the player has to guess it. After each guess, the program gives hints — whether the guess is too high or too low — until the player finds the correct number.
+# 🎯 Number Guessing Game in C
+
+This project is a simple **Number Guessing Game** written in **C programming language**.  
+The program generates a random number between 1 and 100, and the user tries to guess it based on hints.
+
+---
+
+## 🧩 Features
+- Random number generation using `rand()` and `srand()`
+- Interactive user input
+- Hints for “Too High” or “Too Low”
+- Loop-based structure to handle multiple guesses
+- Displays number of attempts taken by the player
+
+---
+
+## ⚙️ Technologies Used
+- C Programming Language
+- Standard Library (`stdio.h`, `stdlib.h`, `time.h`)
+
+---
+
+## 🧠 Concepts Covered
+- Loops (`do-while`)
+- Conditional Statements (`if-else`)
+- Random number generation
+- Input/Output operations
+
+---
+
+## 🚀 How to Run
+1. Clone this repository or download the `.c` file.  
+2. Compile the program using:
+   ```bash
+   gcc number_guess.c -o number_guess
